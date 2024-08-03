@@ -1,0 +1,2 @@
+- useStateの初期化に副作用がある場合
+  - https://github.com/facebook/react/issues/20090
